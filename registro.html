@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Hospital Salud Vida</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Registro de Pacientes</h1>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a class="active" href="registro.html">Regístrese</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contactos.html">Contactos</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <form class="registro-form">
+      <fieldset>
+        <legend>Datos Personales</legend>
+
+        <label>Nombres:</label>
+        <input type="text" name="nombres" required>
+
+        <label>Apellidos:</label>
+        <input type="text" name="apellidos" required>
+
+        <label>Género:</label>
+        <select name="genero" required>
+          <option value="">Seleccione</option>
+          <option>Masculino</option>
+          <option>Femenino</option>
+          <option>Otro</option>
+        </select>
+
+        <label>C.I.:</label>
+        <input type="text" name="ci" required>
+
+        <label>Dirección:</label>
+        <input type="text" name="direccion">
+
+        <label>Celular:</label>
+        <input type="tel" name="cel">
+
+        <label>E-mail:</label>
+        <input type="email" name="email">
+
+        <label>Estado Civil:</label>
+        <select name="estado">
+          <option value="">Seleccione</option>
+          <option>Soltero/a</option>
+          <option>Casado/a</option>
+          <option>Divorciado/a</option>
+          <option>Viudo/a</option>
+        </select>
+
+        <label>Nro. Hijos:</label>
+        <input type="number" name="hijos" min="0" value="0">
+
+        <button type="submit">Enviar Registro</button>
+        <button type="reset" class="btn-secondary">Limpiar</button>
+      </fieldset>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Hospital Salud Vida</p>
+  </footer>
+</body>
+</html>
